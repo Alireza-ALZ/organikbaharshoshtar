@@ -98,3 +98,20 @@ h1 {
   width: 24px;
   height: 24px;
 }
+
+.credit {
+  margin-top: 25px;
+  font-size: 13px;
+  opacity: 0.85;
+}
+
+.credit a {
+  color: white;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.credit a:hover {
+  opacity: 1;
+  text-shadow: 0 0 10px rgba(120, 255, 120, 0.6);
+}
